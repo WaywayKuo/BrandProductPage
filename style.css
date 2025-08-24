@@ -1,0 +1,163 @@
+/* 全域設定 */
+body {
+  font-family: "Noto Sans TC", sans-serif;
+  margin: 0;
+  color: #212529;
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header */
+.header {
+  border-bottom: 1px solid #eee;
+}
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 60px;
+}
+.nav {
+  padding: 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.nav a {
+  margin: 0 40px;
+  text-decoration: none;
+  color: #212529;
+}
+.user-icon {
+  font-size: 20px;
+}
+
+/* 麵包屑 */
+.breadcrumb {
+  font-size: 0.9rem;
+  color: #6C757D;
+  margin: 20px 0;
+}
+
+/* Title */
+.page-title {
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+}
+
+/* Content */
+.content {
+  display: flex;
+  gap: 40px;
+}
+
+/* Sidebar */
+.sidebar ul {
+  width: 250px;
+  flex-shrink: 0;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.sidebar li {
+  margin: 10px 0;
+  color: #212529;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.sidebar li:hover {
+  color: #57A203;
+}
+
+/* Product List */
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+}
+.product-card {
+  flex: 1 1 calc(33.333% - 20px);
+  box-sizing: border-box;
+  padding: 12px;
+  text-align: left;
+
+}
+.product-card img {
+  width: 100%;
+}
+.product-card p {
+  color: #212529;
+  font-size: 16px;
+  font-weight: normal;
+  padding: 0;
+  margin: 0;
+}
+.product-card .product-name {
+  font-size: 16px;
+  font-weight: bold;
+}
+/* Pagination */
+.pagination {
+  text-align: center;
+  margin: 40px 0;
+}
+.pagination a, .pagination span {
+  margin: 0 5px;
+  text-decoration: none;
+  color: #212529;
+}
+.pagination .active {
+  color: #212529;
+  background: #C0FA73;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+/* Promo */
+.promo {
+  background: #E8FEC5;
+  text-align: center;
+  padding: 20px;
+}
+.promo p {
+  font-weight: bold;
+  margin: 0 0 10px;
+}
+.promo button {
+  padding: 8px 16px;
+  border: none;
+  background: #212529;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+
+/* Footer */
+.footer {
+  margin-top: 40px;
+  padding: 20px 0;
+  text-align: center;
+  font-size: 0.9rem;
+}
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #DEE2E6;
+}
+.footer-links a {
+  margin-left: 16px;
+  text-decoration: none;
+  color: #212529;
+  font-weight: 500;
+}
+.copyright{
+  color: #6C757D;
+}
